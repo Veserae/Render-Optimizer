@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "renderoptimizer",
+	"version": "${version}",
+	"name": "Render Optimizer",
+	"description": "Aggressive client-side rendering optimizations for maximum FPS",
+	"authors": ["Veserae"],
+	"contact": {
+		"homepage": "https://github.com/Veserae/Render-Optimizer",
+		"sources": "https://github.com/Veserae/Render-Optimizer",
+		"issues": "https://github.com/Veserae/Render-Optimizer/issues",
+		"repository": "https://github.com/Veserae/Render-Optimizer"
+	},
+	"custom": {
+		"organization": "Veserae",
+		"provider": "GitHub"
+	},
+	"license": "MIT",
+	"icon": "icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.renderoptimizer.RenderOptimizerClient"
+		],
+		"modmenu": [
+			"com.renderoptimizer.config.ModMenuIntegration"
+		]
+	},
+	"mixins": [
+		"renderoptimizer.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.15.0",
+		"minecraft": "1.21.11",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
